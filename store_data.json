@@ -1,0 +1,53 @@
+{
+  "store": {
+    "products": [
+      {
+        "name": "laptop",
+        "price": 2000.0,
+        "stock": 15,
+        "category": "technology"
+      },
+      {
+        "name": "mouse",
+        "price": 50.0,
+        "stock": 50,
+        "category": "technology"
+      },
+      {
+        "name": "phone",
+        "price": 1000.0,
+        "stock": 9,
+        "category": "technology"
+      }
+    ]
+  },
+  "users": {
+    "customers": [
+      {
+        "username": "tohid",
+        "password_hash": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3",
+        "history": [
+          {
+            "timestamp": "2025-08-30T20:34:05",
+            "items": [
+              {
+                "name": "phone",
+                "price": 1000.0,
+                "quantity": 1,
+                "line_total": 1000.0
+              }
+            ],
+            "total": 1000.0
+          }
+        ],
+        "login_history": [
+          "Login at 2025-08-30T20:26:22",
+          "Logout at 2025-08-30T20:27:26",
+          "Login at 2025-08-30T20:33:39",
+          "Login at 2025-08-30T20:34:15",
+          "Logout at 2025-08-30T20:34:25"
+        ]
+      }
+    ]
+  }
+}
